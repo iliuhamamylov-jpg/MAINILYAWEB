@@ -1,0 +1,12 @@
+{
+  "name": "afisha-concerts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Концертная афиша и бронирование билетов",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server/index.cjs",
+    "test": "node --test",
+    "admin": "node server/grant-admin.cjs"
+  }
+}
